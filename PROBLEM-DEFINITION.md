@@ -4,7 +4,7 @@
 |What is your budget for the machine|Less than Rs 3000|CONSTRAINT|
 |How do you want to operate the machine?|Through a mobile app|FUNCTION|
 |What type of material is going to be used|Wax soap|CONSTRAINT|
-|Any safety measures to be taken?|the machine should not start until lid covers are closed|OBJECT|
+|Any safety measures to be taken?|the machine should not start until lid covers are closed|FUNCTION|
 |Should the machine be fully automatic or semi automatic|Fully Automatic|OBJECT|
 |How should the machine look?|It should be attractive|OBJECT|
 |What should be the size of the machine|1.5 x 1.5 x 1.5 ft|CONSTRAINT|
