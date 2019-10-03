@@ -1,6 +1,6 @@
 |QUESTIONS|ANSWER|INFERENCE|
 |---------|------|---------|
-|What task do you want the machine to perform?|Carve a circular on a soap|FUNCTION|
+|What task do you want the machine to perform?|Carve a letter D on a soap|FUNCTION|
 |What is your budget for the machine|Less than Rs 3000|CONSTRAINT|
 |How do you want to operate the machine?|Through a mobile app|FUNCTION|
 |What type of material is going to be used|Wax soap|CONSTRAINT|
@@ -29,6 +29,11 @@
 2. user friendly
 3. Affordable
 4. Attractive
+
+# problem definition version 1.1
+
+
+Design an attractive, user friendly and safe machine which can carve the letter D on a candle. Make use of light weight and feasible materials in order to keep the machine simple and portable.
 
 # Problem Definition version 1.2
 For an upcoming event, design a good looking, user friendly and safe machine which can carve the letter D on a candle which is 12cm tall making use of light weight and affordable materials so that the cost does not exceed Rs 3000 and also falls within the size limit of 1.5 x 1.5 x 1.5 ft dimensions
