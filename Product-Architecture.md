@@ -16,3 +16,6 @@
 
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/pug%20chart.PNG)
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/justi.PNG)
+## conceptual designs
+## design 1
+![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/untitled%20(1).png)
