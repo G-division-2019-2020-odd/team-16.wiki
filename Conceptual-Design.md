@@ -23,3 +23,4 @@ Problem Definition...
 ![MARPHOLOGICAL CHART](https://github.com/G-division-2019-2020-odd/team-16/blob/master/WhatsApp%20Image%202019-10-10%20at%2010.28.53%20PM.jpeg)
 ## conceptual designs
 ## Design 1
+![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/untitled%20(1).png)
