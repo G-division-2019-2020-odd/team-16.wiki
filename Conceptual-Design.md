@@ -24,7 +24,8 @@ Problem Definition...
 ## conceptual designs
 ## Design 1
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/untitled%20(1).png)
-## ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Final_ISOMETRIC%20(1).png)design 2
+## design 2
+## ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Final_ISOMETRIC%20(1).png)d
 ## design 3
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/IMG-20191011-WA0008.jpeg)
 ## design 4
