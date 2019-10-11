@@ -13,3 +13,5 @@
 |user friendly|8|
 |affordable|7|
 |attractive|5|
+
+![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/pug%20chart.PNG)
