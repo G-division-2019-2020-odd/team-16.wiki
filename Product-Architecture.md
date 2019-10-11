@@ -21,5 +21,6 @@
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/sub%20fun.PNG)
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/sub%20syss.PNG)
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/placing.PNG)
+![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/carving.PNG)
 
 
