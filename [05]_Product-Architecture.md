@@ -23,7 +23,18 @@
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/placing.PNG)
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/carving.PNG)
 
+# Circuit_Diagram
+![]()
+
 # Bill_Of_Materials
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Bill_of_materials_FULL.jpg)
 
+# Flow_Chart
+![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Flow_Chart_FULL_MACHINE.png)
 
+
+# GRBL_Firmware
+[GRBL_FirmWare](https://github.com/grbl/grbl)
+
+# Universal_G_Code_Sender
+[Universal_G_Code_Sender](https://winder.github.io/ugs_website/)
