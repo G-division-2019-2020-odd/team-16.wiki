@@ -12,3 +12,6 @@
 
 # Circuit_Diagram
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Stepper_Motor_and_Arduino_CKT.png)
+
+# Bill_Of_Materials
+![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Bill_of_materials_CARVING%20.png)
