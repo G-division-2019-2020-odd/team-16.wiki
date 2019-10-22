@@ -32,9 +32,14 @@
 # Flow_Chart
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Flow_Chart_FULL_MACHINE.png)
 
+# Arduino
+[Arduino](https://www.arduino.cc)
 
 # GRBL_Firmware
 [GRBL_FirmWare](https://github.com/grbl/grbl)
+
+# Image to G-code converter
+[InkScape](https://inkscape.org)
 
 # Universal_G_Code_Sender
 [Universal_G_Code_Sender](https://winder.github.io/ugs_website/)
