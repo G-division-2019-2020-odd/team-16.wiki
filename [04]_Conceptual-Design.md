@@ -24,9 +24,9 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 ## conceptual designs
 ## Design 1
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/untitled%20(1).png)
-## design 2
-## ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Final_ISOMETRIC%20(1).png)d
-## design 3
+## Design 2
+## ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Final_ISOMETRIC%20(1).png)
+## Design 3
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/IMG-20191011-WA0008.jpeg)
-## design 4
+## Design 4
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/20191011_184518%20(1).jpeg)
