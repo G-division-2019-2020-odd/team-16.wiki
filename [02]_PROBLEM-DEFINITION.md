@@ -13,7 +13,6 @@
 |What should be the shape of the wax?|cube shaped|CONSTRAINT|
 |What kind of indications do you want?|Notification indicator for completion|FUNCTION|
 |What are the dimensions of wax to be carved?|4cm Tall|CONSTRAINT|
-|Should it have a separate space to collect waste wax ?|Yes|FUNCTION|
 
 # Prioritizing the identified design objectives
 
