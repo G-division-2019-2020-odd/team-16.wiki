@@ -20,7 +20,7 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 # MARPHOLOGICAL CHART
 
 
-![MARPHOLOGICAL CHART](https://github.com/G-division-2019-2020-odd/team-16/blob/master/WhatsApp%20Image%202019-10-10%20at%2010.28.53%20PM.jpeg)
+![MARPHOLOGICAL CHART](https://github.com/G-division-2019-2020-odd/team-16/blob/master/Marphological%20chart%2001.jpeg)
 ## conceptual designs
 ## Design 1
 ![](https://github.com/G-division-2019-2020-odd/team-16/blob/master/untitled%20(1).png)
