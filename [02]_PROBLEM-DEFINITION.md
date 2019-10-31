@@ -1,6 +1,6 @@
 |QUESTIONS|ANSWER|INFERENCE|
 |---------|------|---------|
-|What task do you want the machine to perform?|Carve word PRAYOG_2019 on wax|FUNCTION|
+|What task do you want the machine to perform?|Carve word "PRAYOG_2019" on wax|FUNCTION|
 |What is your budget for the machine|Less than Rs 3000|CONSTRAINT|
 |How do you want to operate the machine?|Through PC|FUNCTION|
 |What type of material is going to be used|Wax|CONSTRAINT|
