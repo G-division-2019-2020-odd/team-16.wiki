@@ -1,6 +1,6 @@
 |QUESTIONS|ANSWER|INFERENCE|
 |---------|------|---------|
-|What task do you want the machine to perform?|Carve word "PRAYOG_2019" on wax|FUNCTION|
+|What task do you want the machine to perform?|Carve word "KLE" on wax|FUNCTION|
 |What is your budget for the machine|Less than Rs 3000|CONSTRAINT|
 |How do you want to operate the machine?|Through PC|FUNCTION|
 |What type of material is going to be used|Wax|CONSTRAINT|
@@ -32,10 +32,10 @@
 # problem definition version 1.1
 
 
-Design an attractive, user friendly and safe machine which can carve PRAYOG_2019 on a wax. Make use of light weight and feasible materials in order to keep the machine simple and portable.
+Design an attractive, user friendly and safe machine which can carve KLE on a wax. Make use of light weight and feasible materials in order to keep the machine simple and portable.
 
 # Problem Definition version 1.2
-For an upcoming event, design a good looking, user friendly and safe machine which can carve PRAYOG_2019 on a wax which is 12cm tall making use of light weight and affordable materials so that the cost does not exceed Rs 3000 and also falls within the size limit of 1.5 x 1.5 x 1.5 ft dimensions
+For an upcoming event, design a good looking, user friendly and safe machine which can carve KLE on a wax which is 12cm tall making use of light weight and affordable materials so that the cost does not exceed Rs 3000 and also falls within the size limit of 1.5 x 1.5 x 1.5 ft dimensions
 
 # Problem Definition version 1.3
-A good looking, user friendly and safe machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve PRAYOG_2019 on a wax which is 12cm tall. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion. The waste wax must be collected in a separate bin in the machine..
+A good looking, user friendly and safe machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve KLE on a wax which is 12cm tall. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion. The waste wax must be collected in a separate bin in the machine..
